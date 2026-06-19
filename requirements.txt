@@ -1,0 +1,6 @@
+firebase-admin
+pynmea2
+pyserial
+RPLCD
+spidev
+mfrc522
